@@ -1,10 +1,10 @@
 ## [Home](/Karlin-Z/KodakkuAssistScript/wiki/)
 
-### 使用
+### 使用指南
 
 #### [界面](Karlin-Z/KodakkuAssistScript/wiki/界面)
 
-### 编写
+### 编写指南
 
 #### [触发器编写](/Karlin-Z/KodakkuAssistScript/wiki/%E8%A7%A6%E5%8F%91%E5%99%A8%E7%BC%96%E5%86%99)
 

@@ -1,1 +1,2 @@
 Welcome to the KodakkuAssistScript wiki!
+急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急
