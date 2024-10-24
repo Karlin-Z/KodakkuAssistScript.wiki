@@ -2,7 +2,7 @@
 
 ### 使用指南
 
-#### [界面](Karlin-Z/KodakkuAssistScript/wiki/界面)
+#### [界面](/Karlin-Z/KodakkuAssistScript/wiki/%E7%95%8C%E9%9D%A2)
 
 ### 编写指南
 
