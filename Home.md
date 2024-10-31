@@ -1,1 +1,7 @@
-Welcome to the KodakkuAssistScript wiki!急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急急
+Welcome to the KodakkuAssistScript wiki!
+
+各种指南文档激情编写中……
+
+请看右边目录跳转到对应页面，谢谢呱。
+
+希望参与到贡献Wiki的呱呱们，请联系作者呱！
